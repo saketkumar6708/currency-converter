@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id = "c">increase</button>
+    <button id = "c2">decrease</button>
+    <p id = "count">0</p>
+    
+
+</body>
+<script>
+    let inc=document.getElementById("c");
+    let dec=document.getElementById("c2");
+    let count=document.getElementById("count");
+    let counter = 0;
+    inc.addEventListener("click",function(){
+        counter++;
+        count.innerHTML=counter;
+    });
+    dec.addEventListener("click",function(){
+        counter--;
+        count.innerHTML=counter;
+    });
+</script>
+</html>
